@@ -88,7 +88,6 @@
       { t: '✓ kyc/kyb onboarding flows', cls: 'ok' },
       { t: '✓ api · 1000+ contracts validated', cls: 'ok' },
       { t: '✓ fintech · fractional-cent precision', cls: 'ok' },
-      { t: '✓ nlq-engine · intent + accuracy', cls: 'ok' },
       { t: '✓ visual regression', cls: 'ok' },
       { t: '', cls: '' },
       { t: '1284 passed  ·  0 failed  ·  42.7s', cls: 'g' },
