@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35e6d0"/>
+      <stop offset="0.5" stop-color="#24c3e6"/>
+      <stop offset="1" stop-color="#8b7dff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="15%" r="50%">
+      <stop offset="0" stop-color="#35e6d0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#35e6d0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="88%" cy="20%" r="50%">
+      <stop offset="0" stop-color="#8b7dff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b7dff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#78a0dc" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#05070d"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <g transform="translate(90, 96)">
+    <rect x="0" y="0" width="86" height="86" rx="20" fill="none" stroke="url(#g)" stroke-width="3" opacity="0.6"/>
+    <text x="43" y="60" font-family="'Space Grotesk', Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="url(#g)">FN</text>
+  </g>
+
+  <text x="90" y="300" font-family="'Space Grotesk', Arial, sans-serif" font-size="76" font-weight="700" fill="#e8edf7">Fathima Nazir</text>
+  <text x="90" y="372" font-family="'Space Grotesk', Arial, sans-serif" font-size="46" font-weight="700" fill="url(#g)">Quality Engineering Leader</text>
+  <text x="92" y="430" font-family="'JetBrains Mono', monospace" font-size="24" fill="#35e6d0">AI-Augmented QA · Automation Architecture · Hands-on + Product Sense</text>
+  <text x="92" y="478" font-family="'Inter', Arial, sans-serif" font-size="24" fill="#9aa7bd">13+ years · Fintech · KYC · SaaS · Singapore</text>
+
+  <g font-family="'JetBrains Mono', monospace" font-size="22" fill="#35e6a0">
+    <text x="90" y="556">✓ 1284 passed</text>
+    <text x="330" y="556" fill="#64708a">·</text>
+    <text x="360" y="556" fill="#35e6a0">0 failed</text>
+    <text x="520" y="556" fill="#8b7dff">◆ all systems green</text>
+  </g>
+</svg>
