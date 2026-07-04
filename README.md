@@ -29,7 +29,7 @@ The contact form uses **[Web3Forms](https://web3forms.com)** — a free service 
 submissions to your inbox **without exposing your email address anywhere in this repo**.
 
 1. Go to https://web3forms.com, enter your email, and copy the **Access Key** they send you.
-   (Your email lives on Web3Forms' side only — it is never committed here.)
+   (Email lives on Web3Forms' side only — it is never committed.)
 2. In `index.html`, find the contact form and replace:
 
    ```html
@@ -50,7 +50,7 @@ git commit -m "Update portfolio"
 git push
 ```
 
-Live within a minute or two at https://fnazi.github.io.
+Live at https://fnazi.github.io.
 First-time setup: repo must be named exactly `fnazi.github.io`, and
 **Settings → Pages → Source** set to `main` / `/ (root)`.
 
